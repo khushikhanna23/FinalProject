@@ -1,0 +1,306 @@
+[2026-02-13 08:39:05.409] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:39:05.446] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:39:11.305] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:39:11.317] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:39:17.232] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:39:32.766] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:39:45.100] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:39:49.298] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:39:50.597] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:40:28.928] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 08:45:23.525] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:45:23.530] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:45:25.792] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:45:25.799] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:45:29.288] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:45:41.497] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:45:52.386] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:45:56.552] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:45:57.917] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:46:31.439] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 08:46:33.333] [INFO] [TestNG-PoolService-1] ResultPage - Collected 73 price entries.
+[2026-02-13 08:46:35.178] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 08:46:35.179] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 08:46:35.189] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 08:47:29.122] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:47:29.130] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:47:31.221] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:47:31.226] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:47:35.269] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:47:47.959] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:47:59.102] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:48:03.156] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:48:04.547] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:48:42.874] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 08:49:23.296] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:49:23.302] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:49:25.294] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:49:25.301] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:49:27.021] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:49:27.028] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:49:29.468] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:49:29.487] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:49:33.750] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:49:34.801] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:49:50.547] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:49:53.883] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:50:04.221] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:50:05.751] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:50:08.982] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:50:10.181] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:50:10.432] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:50:11.577] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:50:48.792] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 08:50:49.916] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 08:55:55.975] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 08:55:55.982] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 08:55:58.485] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 08:55:58.489] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 08:56:02.614] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 08:56:15.160] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 08:56:26.093] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 08:56:30.188] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 08:56:31.512] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 08:57:10.064] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 12:31:38.497] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 12:31:38.506] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 12:31:42.038] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 12:31:42.043] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 12:31:45.855] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 12:31:58.080] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 12:32:09.120] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 12:32:13.321] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 12:32:14.627] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 12:32:53.014] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 12:38:42.561] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 12:38:42.572] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 12:38:45.588] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 12:38:45.600] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 12:38:53.118] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 12:39:05.626] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 12:39:17.450] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 12:39:21.951] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 12:39:23.514] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 12:40:01.996] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 12:43:38.459] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 12:43:38.469] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 12:43:41.565] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 12:43:41.573] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 12:43:47.758] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 12:44:00.377] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 12:44:11.784] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 12:44:16.477] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 12:44:18.050] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 12:44:56.547] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:01:39.830] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:01:39.846] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:01:46.569] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:01:46.585] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:01:53.032] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:01:59.210] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:02:07.935] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:02:10.716] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:02:11.333] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:02:50.139] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:22:30.148] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:22:30.154] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:22:32.563] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:22:32.566] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:22:35.708] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:22:48.554] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:22:59.703] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:23:03.787] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:23:05.192] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:23:43.836] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:35:27.520] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:35:27.532] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:35:31.119] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:35:31.125] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:35:36.544] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:35:49.366] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:36:01.060] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:36:06.628] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:36:07.131] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:36:45.472] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:37:46.950] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:37:46.962] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:37:50.186] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:37:50.190] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:37:56.026] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:38:09.559] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:38:21.469] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:38:24.870] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:38:25.292] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:39:04.009] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:42:29.793] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:42:29.804] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:42:33.337] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:42:33.345] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:42:40.956] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:42:48.811] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:42:55.952] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:42:58.534] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:42:59.187] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:43:47.706] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:43:47.721] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:43:51.402] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:43:51.412] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:43:58.208] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:44:13.082] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:44:23.885] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:44:25.376] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:44:25.785] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 16:45:04.495] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 16:45:40.189] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 16:45:40.206] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 16:45:43.676] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 16:45:43.687] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 16:45:50.985] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 16:46:04.292] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 16:46:19.122] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 16:46:29.502] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 16:46:30.954] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 19:34:34.246] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 19:34:34.257] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 19:34:38.072] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 19:34:38.078] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 19:34:41.041] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 19:38:31.446] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 19:38:31.453] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 19:38:33.914] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 19:38:33.919] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 19:38:40.692] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 19:38:52.182] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 19:39:01.949] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 19:39:10.566] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 19:39:11.952] [INFO] [TestNG-PoolService-1] HomePage - Clicked Search.
+[2026-02-13 19:52:00.416] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 19:52:00.424] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 19:52:02.884] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 19:52:02.889] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 19:52:06.381] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 19:52:14.591] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 19:52:26.672] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 19:52:35.871] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 19:52:36.027] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 19:52:37.373] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 19:52:38.665] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 19:52:38.666] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 19:52:38.673] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 19:56:48.542] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 19:56:48.549] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 19:56:50.957] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 19:56:50.967] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 19:56:54.589] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 19:57:04.263] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 19:57:16.434] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 19:57:49.396] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:00:14.867] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:00:14.876] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:00:17.269] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:00:17.273] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:00:21.446] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 20:00:34.316] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 20:00:44.062] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 20:00:52.123] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 20:00:52.337] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 20:00:53.580] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:00:54.888] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:00:54.889] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 20:00:54.896] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:06:24.563] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:06:24.571] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:06:26.919] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:06:26.936] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:06:30.651] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:08:10.455] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:08:10.462] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:08:12.875] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:08:12.878] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:08:15.735] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 20:08:28.386] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 20:08:37.595] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 20:08:46.241] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 20:08:46.448] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 20:08:47.800] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:08:48.920] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:08:48.922] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 20:08:48.928] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:13:31.970] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:13:31.985] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:13:35.710] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:13:35.717] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:13:43.010] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 20:13:50.703] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 20:13:58.132] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 20:14:06.425] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 20:14:06.662] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 20:14:08.326] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:14:10.086] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:14:10.087] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 20:14:10.095] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:25:22.973] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:25:22.994] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:25:26.266] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:25:26.277] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:25:32.722] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 20:25:37.526] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 20:25:47.438] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 20:25:56.101] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 20:25:56.444] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 20:25:58.680] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:26:00.875] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:26:00.876] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 20:26:00.887] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 20:38:58.564] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 20:38:58.573] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 20:39:03.665] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 20:39:03.678] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 20:39:09.224] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 20:39:21.866] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 20:39:36.573] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 20:40:34.804] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 20:40:35.132] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 20:40:37.750] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:40:40.687] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 20:40:40.689] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 20:40:40.709] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 21:41:52.404] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 21:41:52.415] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 21:42:08.275] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 21:42:08.279] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 21:42:25.025] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 21:42:31.886] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 21:42:39.104] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 21:42:48.365] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 21:42:48.588] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 21:42:50.381] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 21:42:51.845] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 21:42:51.846] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 21:42:51.855] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 21:44:39.322] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 21:44:39.329] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 21:44:42.257] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 21:44:42.265] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 21:44:57.787] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 21:45:10.070] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 21:45:22.733] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 21:45:36.692] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 21:45:36.890] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 21:45:38.373] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 21:45:39.588] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 21:45:39.589] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 21:45:39.597] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...
+[2026-02-13 23:44:42.688] [INFO] [TestNG-PoolService-1] ConfigReader - Loaded configuration from src/test/resources/config/data.properties
+[2026-02-13 23:44:42.696] [INFO] [TestNG-PoolService-1] DriverFactory - Initializing Chrome browser instance...
+[2026-02-13 23:44:46.046] [INFO] [TestNG-PoolService-1] DriverFactory - Browser initialized and maximized.
+[2026-02-13 23:44:46.055] [INFO] [TestNG-PoolService-1] BaseClass - Navigating to base URL: https://www.makemytrip.com/
+[2026-02-13 23:44:50.224] [INFO] [TestNG-PoolService-1] HomePage - Login/overlays dismissed if present.
+[2026-02-13 23:44:58.713] [INFO] [TestNG-PoolService-1] HomePage - From city selected: New Delhi
+[2026-02-13 23:45:10.743] [INFO] [TestNG-PoolService-1] HomePage - To city selected: Mumbai
+[2026-02-13 23:45:19.842] [INFO] [TestNG-PoolService-1] HomePage - Departure date selected using label substring: Feb 20 2026
+[2026-02-13 23:45:20.104] [INFO] [TestNG-PoolService-1] ResultPage - Results seem to be present (container or visible ₹ price detected).
+[2026-02-13 23:45:21.337] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 23:45:22.582] [INFO] [TestNG-PoolService-1] ResultPage - Collected 1 price entries.
+[2026-02-13 23:45:22.583] [INFO] [TestNG-PoolService-1] ResultPage - Cheapest flight price: ₹2026
+[2026-02-13 23:45:22.591] [INFO] [TestNG-PoolService-1] DriverFactory - Quitting WebDriver...

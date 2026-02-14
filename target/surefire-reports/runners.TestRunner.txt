@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 88.83 s <<< FAILURE! -- in runners.TestRunner
+runners.TestRunner.runScenario["Search flight using properties data", "MakeMyTrip Flight Search"](1) -- Time elapsed: 87.18 s <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for pages.ResultPage$$Lambda/0x000002d290519dc0@5ed42a74 (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\KHUSHI~1.KHA\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60028}, goog:processID: 5884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60028/devtoo..., se:cdpVersion: 144.0.7559.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9f8432eacb12b2ed1de9890ee804e00c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.ResultPage.waitForResults(ResultPage.java:97)
+	at pages.ResultPage.getCheapestPrice(ResultPage.java:168)
+	at stepDefinations.FlightSearchSteps.flight_result_should_be_displayed(FlightSearchSteps.java:65)
+	at ✽.flight result should be displayed(file:///C:/Users/Khushi.Khanna/eclipse-workspace/FinalProjectEvaluation/src/test/resources/features/flight.feature:6)
+

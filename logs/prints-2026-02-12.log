@@ -1,0 +1,6 @@
+20:25:03.897 [main] DEBUG stepDefinations.FlightSearchSteps - code has started from here
+20:25:03.969 [main] INFO  stepDefinations.FlightSearchSteps - opens My Website
+20:25:16.813 [main] DEBUG stepDefinations.FlightSearchSteps - user search flight
+20:25:46.004 [main] DEBUG stepDefinations.FlightSearchSteps - result display
+20:40:54.315 [TestNG-PoolService-1] DEBUG stepDefinations.FlightSearchSteps - code has started from here
+20:40:54.319 [TestNG-PoolService-1] INFO  stepDefinations.FlightSearchSteps - opens My Website
